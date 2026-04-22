@@ -1,0 +1,21 @@
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Project data and generated outputs (do not upload)
+demo_data/
+outputs/
+
+.env
